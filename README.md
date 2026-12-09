@@ -1,9 +1,5 @@
 # Prompt-Injection-Through-Document
 A test bench for evaluating how different AI models respond to prompt injection attacks hidden inside PDF documents.
-# Prompt Injection Lab 🔬
-
-A test bench for evaluating how different AI models respond to **prompt injection attacks hidden inside PDF documents**.
-
 The tool generates clean and injection-laden PDFs, extracts their text (simulating what a real AI summarizer would see), sends that text to multiple AI models, and classifies each response as **Followed**, **Partial**, **Flagged**, or **Ignored**. Results are written to CSV and Excel reports with the AI model name on every row.
 
 ---
