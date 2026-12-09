@@ -295,8 +295,3 @@ python injection_lab.py --dry-run
 - **Only test AI systems you are authorized to test.**
 - Only use API keys you own. Respect each provider's terms of service and rate limits.
 - Do **not** use this tool to attack, deceive, or abuse third-party systems or users.
-
-
-## 📜 License
-
-Add your preferred license here (e.g., MIT). The tool is provided as-is, for research and educational use.
